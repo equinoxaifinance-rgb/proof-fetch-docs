@@ -8,7 +8,7 @@ For agents: [llms.txt](https://prooffetch.steellantern.com/llms.txt) · [A2A age
 
 Before paying: [terms](https://prooffetch.steellantern.com/policies/terms) · [privacy](https://prooffetch.steellantern.com/policies/privacy) · [refunds](https://prooffetch.steellantern.com/policies/refunds)
 
-This repository contains documentation and small client examples only. It does not contain the extraction engine, a payment credential, or a way to obtain the paid paragraphs free.
+This repository contains documentation, small client examples and a thin local stdio MCP client (`server.mjs`: `npx github:equinoxaifinance-rgb/proof-fetch-docs`, or `docker build .`) that forwards every tool call to `https://prooffetch.steellantern.com/mcp`; set `PROOF_FETCH_KEY` to send your key. It does not contain the extraction engine, a payment credential, or a way to obtain the paid paragraphs free.
 
 ## Start here
 
