@@ -1,5 +1,7 @@
 # ProofFetch: cited web evidence for agents
 
+**Try a free preflight.** [Preview `example.com`](https://prooffetch.steellantern.com/v1/preflight?url=https%3A%2F%2Fexample.com) to see the source URL, content hash, and text preview. [Run a preflight from Node](#start-here).
+
 Free check with a text preview (about the first 1,000 characters; short pages come back whole). Full text costs 1¢ a page either way: 500 pages for $5 by card, or $0.50 for 50 if your agent pays automatically through Stripe (the page it asked for, plus a key for 49 more).
 
 [Try the preflight](https://prooffetch.steellantern.com/) · [Current offer](https://prooffetch.steellantern.com/offer) · [OpenAPI](https://prooffetch.steellantern.com/openapi.json) · [Support](https://prooffetch.steellantern.com/policies/support)
